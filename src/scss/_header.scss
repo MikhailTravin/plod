@@ -1,0 +1,12 @@
+.header {
+  padding: 65px 0px 0px 0px;
+  // .header__logo
+
+  &__logo {
+    display: flex;
+    img {
+      height: 37px;
+      width: auto;
+    }
+  }
+}

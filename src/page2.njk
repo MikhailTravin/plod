@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <title>Страница2</title>
+    {% include 'blocks/head.njk' %}
+</head>
+
+<body class="preload mp">
+    <div class="main-wrapper-outer">
+        {% include 'blocks/header.njk' %}
+        <main class="main">
+
+            <div class="block-page2">
+                <div class="container">
+                    <div class="block-page2__content">
+                        <div class="block-page2__column">
+                            <h2 class="title2">Карта</h2>
+                            <img src="img/map1.webp" alt="" class="block-page2__map1">
+                            <div class="block-page2__heading-complex">
+                                <div class="block-page2__title">15 км от вас </div>
+                                <div class="block-page2__text">35 мин</div>
+                            </div>
+                        </div>
+                        <div class="block-page2__scheme-area">
+                            <h2 class="title2">Схема участка</h2>
+                            <div class="block-page2__subtitle">Левшино</div>
+                            <div class="scheme-block-page2">
+                                <div class="scheme-block-page2__line top"></div>
+                                <div class="scheme-block-page2__line left"></div>
+                                <div class="scheme-block-page2__line right"></div>
+                                <div class="scheme-block-page2__column">
+                                    <span class="active"></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="scheme-block-page2__column">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="scheme-block-page2__column">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="scheme-block-page2__line bottom"></div>
+                                <div class="scheme-block-page2__line left2"></div>
+                                <div class="scheme-block-page2__line right2"></div>
+                            </div>
+                        </div>
+                        <div class="block-page2__area">
+                            <h2 class="title2">Участки</h2>
+                            <div class="block-page2__body">
+                                <a href="#" class="block-page2__item">
+                                    <div class="block-page2__image">
+                                        <img src="img/image2.webp" alt="">
+                                    </div>
+                                    <p>
+                                        Левшино
+                                    </p>
+                                </a>
+                                <a href="#" class="block-page2__item">
+                                    <div class="block-page2__image">
+                                        <img src="img/image3.webp" alt="">
+                                    </div>
+                                    <p>
+                                        Голованово
+                                    </p>
+                                </a>
+                                <a href="#" class="block-page2__item">
+                                    <div class="block-page2__image">
+                                        <img src="img/image1.webp" alt="">
+                                    </div>
+                                    <p>
+                                        Оверята
+                                    </p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__icons">
+                    <a href="#" class="footer__icon">
+                        <img src="img/tag.svg" alt="">
+                    </a>
+                    <a href="#" class="footer__icon active">
+                        <img src="img/map.svg" alt="">
+                    </a>
+                    <a href="#" class="footer__icon">
+                        <img src="img/delivery-truck.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    {% include 'blocks/scripts.njk' %}
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <title>Страница3</title>
+    {% include 'blocks/head.njk' %}
+</head>
+
+<body class="preload mp">
+    <div class="main-wrapper-outer">
+        {% include 'blocks/header.njk' %}
+        <main class="main">
+
+            <div class="block-page3">
+                <div class="container">
+                    <div class="block-page3__content">
+                        <div class="block-page3__column">
+                            <h2 class="title2">Доставка</h2>
+                            <img src="img/map2.webp" alt="" class="block-page3__map2">
+                            <ul>
+                                <li>
+                                    Курьер в пути
+                                    <span>35 мин</span>
+                                </li>
+                                <li>
+                                    Объем продукции
+                                    <span>5 кг</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__icons">
+                    <a href="#" class="footer__icon">
+                        <img src="img/tag.svg" alt="">
+                    </a>
+                    <a href="#" class="footer__icon">
+                        <img src="img/map.svg" alt="">
+                    </a>
+                    <a href="#" class="footer__icon active">
+                        <img src="img/delivery-truck.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    {% include 'blocks/scripts.njk' %}
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <title>Страница приветствие</title>
+    {% include 'blocks/head.njk' %}
+</head>
+
+<body class="preload mp">
+    <div class="main-wrapper-outer">
+        <main>
+
+            <div class="block-registration">
+                <div class="container">
+                    <div class="block-registration__content">
+                        <form class="block-registration__form">
+                            <h1 class="title1">Регистрация</h1>
+                            <div class="block-registration__inputs">
+                                <input autocomplete="off" type="text" name="form[]" placeholder="Имя" class="input">
+                                <input autocomplete="off" type="text" name="form[]" placeholder="Email" class="input">
+                                <input autocomplete="off" type="text" name="form[]" placeholder="Пароль" class="input">
+                            </div>
+                        </form>
+                        <div class="block-registration__buttons">
+                            <a href="#" class="btn">Продолжить</a>
+                            <a href="#" class="block-registration__exit">Войти</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    {% include 'blocks/scripts.njk' %}
+</body>
+
+</html>

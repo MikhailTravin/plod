@@ -1,0 +1,85 @@
+body {
+  color: var(--theme-color-text-common);
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 120%;
+  background: #f5f9e9;
+  .lock & {
+    overflow: hidden;
+  }
+}
+
+body.noscroll {
+  overflow: hidden;
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+fieldset,
+fieldset legend {
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  outline: none;
+  color: currentcolor;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s;
+  min-height: 52px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 122%;
+  text-align: center;
+  border-radius: 20px;
+  background-color: var(--theme-color-accent);
+  padding: 5px 20px;
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+.title2 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 25px;
+  line-height: 140%;
+}
+
+.title1 {
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 100%;
+  margin: 0px 0px 83px 0px;
+}
+
+.input {
+  width: 100%;
+  border: 3px solid rgba(60, 60, 60, 0.1);
+  border-radius: 20px;
+  padding: 5px 10px 5px 20px;
+  height: 52px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 122%;
+  &::placeholder {
+    color: var(--theme-color-text-common);
+  }
+}

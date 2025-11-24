@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <title>Страница1</title>
+    {% include 'blocks/head.njk' %}
+</head>
+
+<body class="preload mp">
+    <div class="main-wrapper-outer">
+        {% include 'blocks/header.njk' %}
+        <main class="main">
+
+            <div class="block-page1">
+                <div class="container">
+                    <div class="block-page1__content">
+                        <div class="block-page1__column">
+                            <h2 class="title2">Мой участок</h2>
+                            <div class="block-page1__subtitle">• 10 м²</div>
+                            <div class="block-page1__line">
+                                <span style="width:70%;"></span>
+                            </div>
+                            <ul>
+                                <li>Посадка</li>
+                                <li>Обслуживание</li>
+                                <li>Сбор</li>
+                            </ul>
+                        </div>
+                        <div class="block-page1__column">
+                            <div class="block-page1__heading-complex">
+                                <h2 class="title2">Трансляция</h2>
+                                <div class="block-page1__data">25.10.25</div>
+                            </div>
+                            <a href="files/videos/video.mp4" data-fancybox="gallery1" class="block-page1__video">
+                                <img src="img/image1.webp" alt="" class="block-page1__pic1">
+                                <div class="block-page1__play">
+                                    <img src="img/play.svg" alt="">
+                                </div>
+                            </a>
+                            <div class="block-page1__icons">
+                                <div class="block-page1__icon">
+                                    <img src="img/icon1.svg" alt="">
+                                    <span>24°C</span>
+                                </div>
+                                <div class="block-page1__icon">
+                                    <img src="img/icon2.svg" alt="">
+                                    <span>68%</span>
+                                </div>
+                                <div class="block-page1__icon">
+                                    <img src="img/icon3.svg" alt="">
+                                    <span>Оптимально</span>
+                                </div>
+                            </div>
+                            <div class="block-page1__buttons">
+                                <div class="block-page1__button">
+                                    <div class="btn">Полить растение</div>
+                                    <span>Через 2:15</span>
+                                </div>
+                                <div class="block-page1__button">
+                                    <div class="btn">Собрать урожай</div>
+                                    <span>Станет доступно через 3 дня</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="block-page1__column">
+                            <h2 class="title2">Музыка для растений</h2>
+                            <form action="#" class="block-page1__search">
+                                <input autocomplete="off" type="text" name="form[]" placeholder="Поиск" class="input">
+                            </form>
+                            <div class="block-page1__list">
+                                <div class="block-page1__item">
+                                    <div class="block-page1__number">01</div>
+                                    <span>Ф. Шопен — Marriage D'Amour</span>
+                                </div>
+                                <div class="block-page1__item">
+                                    <div class="block-page1__number">02</div>
+                                    <span>Э. Сати — Gymnopédie No.1</span>
+                                </div>
+                                <div class="block-page1__item">
+                                    <div class="block-page1__number">03</div>
+                                    <span>Л. Бетховен — Moonlight Sonata</span>
+                                </div>
+                                <div class="block-page1__item">
+                                    <div class="block-page1__number">04</div>
+                                    <span>К. Дебюсси — Clair de Lune</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__icons">
+                    <a href="#" class="footer__icon active">
+                        <img src="img/tag.svg" alt="">
+                    </a>
+                    <a href="#" class="footer__icon">
+                        <img src="img/map.svg" alt="">
+                    </a>
+                    <a href="#" class="footer__icon">
+                        <img src="img/delivery-truck.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    {% include 'blocks/scripts.njk' %}
+</body>
+
+</html>
